@@ -27,12 +27,15 @@ A PCB business card with an NXP NT3H2111 NFC tag and a trace antenna: tap a phon
 
 ## Hardware
 
-| Part | Notes |
-|---|---|
-| NT3H2111 | NFC tag IC |
-| PCB trace antenna | on LA/LB |
-| LED + resistor | field-power indicator |
-| 220 nF | VOUT decoupling |
+| Ref | Part | Notes |
+|---|---|---|
+| U1 | NXP NT3H2111W0FHKH | NTAG I²C plus tag IC (LCSC C710403) |
+| — | 48 × 48 mm trace coil | antenna on LA (pin 1) / LB (pin 8) |
+| C1 | 220 nF, 0603 | VOUT decoupling |
+| LED1 | 0805 yellow LED | lights from harvested field power |
+| R1 | 47 Ω, 0603 | LED current limit |
+
+SCL, SDA and FD are left unconnected: the card only needs the RF side, so nothing is wired to the I²C pins.
 
 ## Build and run
 
