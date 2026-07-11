@@ -3,9 +3,16 @@
 A PCB business card with an NXP NT3H2111 NFC tag and a trace antenna: tap a phone and it opens my portfolio. Built for Hack Club's Hacker Card jam, designed in EasyEDA and assembled by JLCPCB.
 
 <!-- photo:start -->
+![NFC business card, front](docs/img/pcb-front.png)
 <!-- photo:end -->
 
 <!-- results:start -->
+## Results
+
+| Metric | Value | How measured |
+|---|---|---|
+| DRC | clean, 3 antenna/drill flags reviewed and explained | EasyEDA DRC |
+| Minimum clearance | 0.69 mm | EasyEDA DRC |
 <!-- results:end -->
 
 ## How it works
@@ -39,7 +46,7 @@ SCL, SDA and FD are left unconnected: the card only needs the RF side, so nothin
 
 ## Build and run
 
-- `hardware/`: EasyEDA source, schematic PDF, Gerbers, BOM and pick-and-place, ready to order from JLCPCB.
+- `hardware/`: EasyEDA schematic and PCB source. Open them in EasyEDA Standard (File → Open → EasyEDA Source), then generate Gerbers, BOM and pick-and-place to order from JLCPCB. The phone number on the silkscreen is removed from the published PCB file.
 - Write the URL with NXP TagWriter; check it with NXP TagInfo.
 
 ## Verification
@@ -50,7 +57,11 @@ SCL, SDA and FD are left unconnected: the card only needs the RF side, so nothin
 
 ## Photos and captures
 
-<!-- front of the card, phone tapping it, handing it over -->
+### Schematic
+
+![Schematic](docs/img/schematic.png)
+
+<!-- photos of the assembled card and a phone tap go here -->
 
 ## Credits
 
