@@ -74,7 +74,6 @@ Based on Hack Club's Hacker Card jam.
 ## Repo layout
 
 ```
-hardware/  EasyEDA source, schematic PDF, Gerbers, BOM, pick-and-place
-art/       front/back images
-docs/      photos, read-range results
+hardware/  EasyEDA schematic + PCB source
+docs/img/  photo, PCB render, schematic
 ```
