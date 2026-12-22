@@ -1,4 +1,4 @@
-# nfc-business-card
+# NFC Business Card
 
 A PCB business card with an NXP NT3H2111 NFC tag and a trace antenna: tap a phone and it opens my portfolio. Built for Hack Club's Hacker Card jam, designed in EasyEDA and assembled by JLCPCB.
 
@@ -13,6 +13,7 @@ A PCB business card with an NXP NT3H2111 NFC tag and a trace antenna: tap a phon
 |---|---|---|
 | DRC | clean, 3 antenna/drill flags reviewed and explained | EasyEDA DRC |
 | Minimum clearance | 0.69 mm | EasyEDA DRC |
+| Read range | 4 cm max | iPhone 15, tapped many times while moving the phone further from the card; the longest distance that still opened the link, measured with a ruler |
 <!-- results:end -->
 
 ## How it works
